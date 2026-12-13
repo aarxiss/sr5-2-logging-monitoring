@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+*.db
+*.mdf
+*.ldf
+*.mp4
+raw_capture.mp4
+preview.png
